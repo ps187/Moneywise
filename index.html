@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoneyWise — Pocket Money &amp; Savings Tracker</title>
+    <meta
+      name="description"
+      content="Track pocket money, everyday expenses, and dated savings goals in Indian Rupees right in your browser."
+    />
+    <meta property="og:title" content="MoneyWise — Pocket Money &amp; Savings Tracker" />
+    <meta
+      property="og:description"
+      content="Track pocket money, everyday expenses, and dated savings goals in Indian Rupees right in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('moneywise:v1:theme');
+          var theme =
+            stored === 'dark' || stored === 'light'
+              ? stored
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F6F2] text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-emerald-100 selection:text-emerald-950 dark:selection:bg-emerald-900/50 dark:selection:text-emerald-100 transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,223 @@
+@import "tailwindcss";
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes coin-bounce-top {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  38% {
+    transform: translateY(-4.5px) rotate(-5deg);
+  }
+  72% {
+    transform: translateY(0.75px) rotate(1.5deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes coin-bounce-mid {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  40% {
+    transform: translateY(-2.5px) rotate(2.5deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes coin-bounce-bottom {
+  0% {
+    transform: translateY(0);
+  }
+  42% {
+    transform: translateY(-1px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes coin-sparkle-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+
+.coin-layer-top {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: coin-bounce-top 460ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.coin-layer-mid {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: coin-bounce-mid 420ms cubic-bezier(0.22, 1, 0.36, 1) 30ms forwards;
+}
+
+.coin-layer-bottom {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: coin-bounce-bottom 380ms cubic-bezier(0.22, 1, 0.36, 1) 55ms forwards;
+}
+
+.coin-sparkle-pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: coin-sparkle-pop 480ms ease-out forwards;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mw-card-lift {
+    transition:
+      transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 220ms ease,
+      background-color 200ms ease;
+  }
+
+  .mw-card-lift:hover {
+    border-color: rgb(16 185 129 / 0.42);
+    box-shadow:
+      0 10px 24px -14px rgb(15 23 42 / 0.14),
+      0 0 0 1px rgb(16 185 129 / 0.08);
+  }
+
+  .dark .mw-card-lift:hover {
+    border-color: rgb(52 211 153 / 0.36);
+    box-shadow:
+      0 12px 26px -14px rgb(0 0 0 / 0.55),
+      0 0 0 1px rgb(52 211 153 / 0.12);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .mw-card-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.mw-cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0;
+  transform: translate3d(calc(var(--mw-mx, -120px) - 50%), calc(var(--mw-my, -120px) - 50%), 0);
+  background: radial-gradient(
+    circle,
+    rgb(16 185 129 / 0.28) 0%,
+    rgb(16 185 129 / 0.14) 55%,
+    rgb(16 185 129 / 0) 100%
+  );
+  border: 1px solid rgb(16 185 129 / 0.42);
+  box-shadow:
+    0 0 14px 2px rgb(16 185 129 / 0.24),
+    0 0 28px 6px rgb(16 185 129 / 0.1);
+  transition: opacity 180ms ease;
+}
+
+.dark .mw-cursor-follower {
+  background: radial-gradient(
+    circle,
+    rgb(52 211 153 / 0.3) 0%,
+    rgb(16 185 129 / 0.16) 55%,
+    rgb(16 185 129 / 0) 100%
+  );
+  border-color: rgb(52 211 153 / 0.48);
+  box-shadow:
+    0 0 16px 3px rgb(52 211 153 / 0.28),
+    0 0 32px 8px rgb(16 185 129 / 0.14);
+}
+
+.mw-cursor-follower[data-visible="true"] {
+  opacity: 1;
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .mw-cursor-follower {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .mw-card-lift,
+  .mw-card-lift:hover,
+  .coin-layer-top,
+  .coin-layer-mid,
+  .coin-layer-bottom,
+  .coin-sparkle-pop,
+  button,
+  button g,
+  a,
+  section {
+    transform: none !important;
+    translate: none !important;
+    rotate: none !important;
+    scale: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
