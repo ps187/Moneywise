@@ -22,24 +22,28 @@ All data in the app and in the demo profile is fictional sample data.
 
 **Desktop (dark theme)**
 
-![Desktop dark theme]<img width="1366" height="768" alt="Screenshot (1139)" src="https://github.com/user-attachments/assets/6d3cf348-141f-43ae-ac96-853d3541153a" />
+![Desktop dark theme]<img width="1366" height="644" alt="Screenshot (1139)" src="https://github.com/user-attachments/assets/f510d25c-6d34-430d-a310-1999a0bb6fa4" />
+
 
 
 **Desktop (light theme)**
 
-![Desktop light theme]<img width="1366" height="768" alt="Screenshot (1140)" src="https://github.com/user-attachments/assets/c23b5344-1081-4d58-bdcc-15c992db2710" />
+![Desktop light theme]<img width="1366" height="647" alt="Screenshot (1140)" src="https://github.com/user-attachments/assets/59182cde-6e74-4979-8503-153ea069b769" />
+
 
 
 
 
 **Mobile view**
 
-![Mobile view]<img width="924" height="1599" alt="WhatsApp Image 2026-12-16 at 9 07 47 PM" src="https://github.com/user-attachments/assets/603defe2-d6f6-47a6-a41c-da611c3f58e5" />
+![Mobile view]<img width="924" height="1599" alt="WhatsApp Image 2026-12-16 at 9 07 47 PM" src="https://github.com/user-attachments/assets/ae36803a-df99-406d-8a72-02635fe64cb5" />
+
 
 
 **What-If Simulator and Coach**
 
-![Simulator and Coach]<img width="1366" height="768" alt="Screenshot (1142)" src="https://github.com/user-attachments/assets/90a9d907-b215-4847-9e1f-ac964eba3956" />
+![Simulator and Coach]<img width="1366" height="647" alt="Screenshot (1142)" src="https://github.com/user-attachments/assets/16379ea5-d0a0-40c9-ae79-d95b5a118dc7" />
+
 
 
 ## Core Features (F1 to F6)
