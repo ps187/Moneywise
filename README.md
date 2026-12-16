@@ -4,7 +4,7 @@ MoneyWise is a mobile-first personal finance tracker for students, built in Indi
 
 Built for **IAIB 2026 (Ignite AI), Stage 3**.
 
-**Live app:** [PASTE YOUR VERCEL LINK HERE]
+**Live app:** (https://moneywise-tau.vercel.app)
 
 ## Privacy and How It Works
 
@@ -22,19 +22,25 @@ All data in the app and in the demo profile is fictional sample data.
 
 **Desktop (dark theme)**
 
-![Desktop dark theme](./screenshots/desktop-dark.png)
+![Desktop dark theme]<img width="1366" height="768" alt="Screenshot (1139)" src="https://github.com/user-attachments/assets/6d3cf348-141f-43ae-ac96-853d3541153a" />
+
 
 **Desktop (light theme)**
 
-![Desktop light theme](./screenshots/desktop-light.png)
+![Desktop light theme]<img width="1366" height="768" alt="Screenshot (1140)" src="https://github.com/user-attachments/assets/c23b5344-1081-4d58-bdcc-15c992db2710" />
+
+
+
 
 **Mobile view**
 
-![Mobile view](./screenshots/mobile-view.png)
+![Mobile view]<img width="924" height="1599" alt="WhatsApp Image 2026-12-16 at 9 07 47 PM" src="https://github.com/user-attachments/assets/603defe2-d6f6-47a6-a41c-da611c3f58e5" />
+
 
 **What-If Simulator and Coach**
 
-![Simulator and Coach](./screenshots/simulator-coach.png)
+![Simulator and Coach]<img width="1366" height="768" alt="Screenshot (1142)" src="https://github.com/user-attachments/assets/90a9d907-b215-4847-9e1f-ac964eba3956" />
+
 
 ## Core Features (F1 to F6)
 
